@@ -9,7 +9,7 @@ set -u
 REPO_RAW="https://raw.githubusercontent.com/yuzanmuzan75-del/termux-app/master"
 LAB_DIR="$HOME/lab"
 PACKAGES="curl wget python jq git openssh dnsutils nano zip unzip netcat-openbsd"
-LAB_FILES="lab.py lab_attack_patch.py lab_strict_web.py"
+LAB_FILES="lab.py lab_attack_patch.py lab_strict_web.py lab_billing.py"
 
 say()  { printf '\n==> %s\n' "$1"; }
 fail() { printf '\n[GAGAL] %s\n' "$1" >&2; exit 1; }
@@ -104,6 +104,7 @@ Langkah berikutnya:
        python3 lab.py
        python3 lab_attack_patch.py
        python3 lab_strict_web.py
+       python3 lab_billing.py
   2. Tes request manual (target milik sendiri / diizinkan saja):
        curl -I https://example.com
        dig example.com
